@@ -6,8 +6,8 @@ Dëst Dokument gëtt op github synchroniséiert: https://github.com/leaveearthgi
 
 ## 1 Dokument Informatiounen
 
-- Dokument Versioun Zuel: 148
-- Dokument Kreatioun Zäit: 2026-11-27 (GMT)
+- Dokument Versioun Zuel: 149
+- Dokument Kreatioun Zäit: 2026-12-04 (GMT)
 
 ## 2 Plan Detailer
 

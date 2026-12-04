@@ -6,8 +6,8 @@ Iwe yi yoo muuṣiṣẹpọ si github: https://github.com/leaveearthgit/leaveea
 
 ## 1 Iwe Alaye
 
-- Nọmba version iwe: 148
-- Akoko ẹda iwe: 2026-11-27 (GMT)
+- Nọmba version iwe: 149
+- Akoko ẹda iwe: 2026-12-04 (GMT)
 
 ## 2 Awọn alaye Eto
 

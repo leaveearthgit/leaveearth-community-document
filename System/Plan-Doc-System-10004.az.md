@@ -6,8 +6,8 @@ Bu sənəd github ilə sinxronlaşdırılacaq: https://github.com/leaveearthgit/
 
 ## 1 Sənəd Məlumatı
 
-- Sənədin versiya nömrəsi: 148
-- Sənədin yaradılması vaxtı: 2026-11-27 (GMT)
+- Sənədin versiya nömrəsi: 149
+- Sənədin yaradılması vaxtı: 2026-12-04 (GMT)
 
 ## 2 Plan təfərrüatları
 

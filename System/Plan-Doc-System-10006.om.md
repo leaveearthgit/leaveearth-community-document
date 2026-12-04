@@ -6,8 +6,8 @@ Galmeen kun github waliin walsimsiifama: https://github.com/leaveearthgit/leavee
 
 ## 1 Odeeffannoo Sanadaa
 
-- Lakkoofsa gosa galmee: 148
-- Yeroo sanada uumuu: 2026-11-27 (GMT)
+- Lakkoofsa gosa galmee: 149
+- Yeroo sanada uumuu: 2026-12-04 (GMT)
 
 ## 2 Bal'ina Karoora
 

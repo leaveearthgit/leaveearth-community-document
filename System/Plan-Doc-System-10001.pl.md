@@ -6,8 +6,8 @@ Ten dokument zostanie zsynchronizowany z githubem: https://github.com/leaveearth
 
 ## 1 Informacje o dokumencie
 
-- Numer wersji dokumentu: 148
-- Czas tworzenia dokumentu: 2026-11-27 (GMT)
+- Numer wersji dokumentu: 149
+- Czas tworzenia dokumentu: 2026-12-04 (GMT)
 
 ## 2 Szczegóły planu
 

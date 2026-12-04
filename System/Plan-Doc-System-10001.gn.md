@@ -6,8 +6,8 @@ Ko kuatia oñembojoajúta github ndive: https://github.com/leaveearthgit/leaveea
 
 ## 1 Kuatia Marandu
 
-- Kuatia versión número: 148
-- Kuatia apo ára: 2026-11-27 (GMT)
+- Kuatia versión número: 149
+- Kuatia apo ára: 2026-12-04 (GMT)
 
 ## 2 Detalle Plan rehegua
 

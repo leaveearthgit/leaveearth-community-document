@@ -6,8 +6,8 @@ This document will be synchronized to github: https://github.com/leaveearthgit/l
 
 ## 1 Documentum Information
 
-- Document version numerus: 148
-- Documenti creatio tempore: 2026-11-27 (GMT)
+- Document version numerus: 149
+- Documenti creatio tempore: 2026-12-04 (GMT)
 
 ## 2 Consilium Details
 

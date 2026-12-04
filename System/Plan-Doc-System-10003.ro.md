@@ -6,8 +6,8 @@ Acest document va fi sincronizat cu github: https://github.com/leaveearthgit/lea
 
 ## 1 Informații despre document
 
-- Numărul versiunii documentului: 148
-- Timpul de creare a documentului: 2026-11-27 (GMT)
+- Numărul versiunii documentului: 149
+- Timpul de creare a documentului: 2026-12-04 (GMT)
 
 ## 2 Detalii plan
 

@@ -6,8 +6,8 @@ Dan id-dokument se jkun sinkronizzat ma 'github: https://github.com/leaveearthgi
 
 ## 1 Informazzjoni dwar id-Dokument
 
-- Numru tal-verżjoni tad-dokument: 148
-- Ħin tal-ħolqien tad-dokument: 2026-11-27 (GMT)
+- Numru tal-verżjoni tad-dokument: 149
+- Ħin tal-ħolqien tad-dokument: 2026-12-04 (GMT)
 
 ## 2 Dettalji tal-Pjan
 

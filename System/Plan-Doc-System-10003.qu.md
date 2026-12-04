@@ -6,8 +6,8 @@ Kay qillqaqa github nisqawanmi tinkuchisqa kanqa: https://github.com/leaveearthg
 
 ## 1 Qillqamanta Willakuy
 
-- Qillqap laya yupaynin: 148
-- Qillqakuna paqarichiy pacha: 2026-11-27 (GMT)
+- Qillqap laya yupaynin: 149
+- Qillqakuna paqarichiy pacha: 2026-12-04 (GMT)
 
 ## 2 Planmanta Detalles
 
