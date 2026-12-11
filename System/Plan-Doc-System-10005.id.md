@@ -6,8 +6,8 @@ Dokumen ini akan disinkronkan ke github: https://github.com/leaveearthgit/leavee
 
 ## 1 Informasi Dokumen
 
-- Nomor versi dokumen: 149
-- Waktu pembuatan dokumen: 2026-12-04 (GMT)
+- Nomor versi dokumen: 150
+- Waktu pembuatan dokumen: 2026-12-11 (GMT)
 
 ## 2 Detail Rencana
 

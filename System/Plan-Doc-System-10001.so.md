@@ -6,8 +6,8 @@ Dukumeentigan waxa lala mid dhigi doonaa github: https://github.com/leaveearthgi
 
 ## 1 Macluumaadka Dukumentiga
 
-- Dukumeenti lambarka nooca: 149
-- Wakhtiga abuurista dukumeenti: 2026-12-04 (GMT)
+- Dukumeenti lambarka nooca: 150
+- Wakhtiga abuurista dukumeenti: 2026-12-11 (GMT)
 
 ## 2 Faahfaahinta Qorshaha
 

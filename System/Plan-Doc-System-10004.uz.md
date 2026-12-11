@@ -6,8 +6,8 @@ Ushbu hujjat github bilan sinxronlashtiriladi: https://github.com/leaveearthgit/
 
 ## 1 Hujjat ma'lumotlari
 
-- Hujjat versiyasi raqami: 149
-- Hujjatni yaratish vaqti: 2026-12-04 (GMT)
+- Hujjat versiyasi raqami: 150
+- Hujjatni yaratish vaqti: 2026-12-11 (GMT)
 
 ## 2 Reja tafsilotlari
 

@@ -6,8 +6,8 @@ Hati hii itasawazishwa na github: https://github.com/leaveearthgit/leaveearth-co
 
 ## 1 Taarifa ya Hati
 
-- Nambari ya toleo la hati: 149
-- Wakati wa kuunda hati: 2026-12-04 (GMT)
+- Nambari ya toleo la hati: 150
+- Wakati wa kuunda hati: 2026-12-11 (GMT)
 
 ## 2 Maelezo ya Mpango
 

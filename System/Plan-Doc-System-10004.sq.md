@@ -6,8 +6,8 @@ Ky dokument do të sinkronizohet me github: https://github.com/leaveearthgit/lea
 
 ## 1 Informacioni i Dokumentit
 
-- Numri i versionit të dokumentit: 149
-- Koha e krijimit të dokumentit: 2026-12-04 (GMT)
+- Numri i versionit të dokumentit: 150
+- Koha e krijimit të dokumentit: 2026-12-11 (GMT)
 
 ## 2 Detajet e planit
 

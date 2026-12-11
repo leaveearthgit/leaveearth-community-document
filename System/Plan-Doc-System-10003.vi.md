@@ -6,8 +6,8 @@ Tài liệu này sẽ được đồng bộ lên github: https://github.com/leav
 
 ## 1 thông tin tài liệu
 
-- Số phiên bản tài liệu: 149
-- Thời gian tạo tài liệu: 2026-12-04 (GMT)
+- Số phiên bản tài liệu: 150
+- Thời gian tạo tài liệu: 2026-12-11 (GMT)
 
 ## 2 Chi tiết kế hoạch
 

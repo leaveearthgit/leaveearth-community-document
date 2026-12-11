@@ -6,8 +6,8 @@ Chikalatachi chidzalumikizidwa ku github: https://github.com/leaveearthgit/leave
 
 ## 1 Zolemba Zolemba
 
-- Nambala ya mtundu wa zolemba: 149
-- Nthawi yopanga zolemba: 2026-12-04 (GMT)
+- Nambala ya mtundu wa zolemba: 150
+- Nthawi yopanga zolemba: 2026-12-11 (GMT)
 
 ## 2 Tsatanetsatane wa Mapulani
 

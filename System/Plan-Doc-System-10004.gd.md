@@ -6,8 +6,8 @@ Thèid an sgrìobhainn seo a shioncronachadh gu github: https://github.com/leave
 
 ## 1 Fiosrachadh Sgrìobhainn
 
-- Àireamh dreach na sgrìobhainn: 149
-- Ùine cruthachaidh sgrìobhainnean: 2026-12-04 (GMT)
+- Àireamh dreach na sgrìobhainn: 150
+- Ùine cruthachaidh sgrìobhainnean: 2026-12-11 (GMT)
 
 ## 2 Mion-fhiosrachadh Plana
 

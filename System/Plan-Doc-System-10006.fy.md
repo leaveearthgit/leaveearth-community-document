@@ -6,8 +6,8 @@ Dit dokumint sil syngronisearre wurde nei github: https://github.com/leaveearthg
 
 ## 1 Dokumint ynformaasje
 
-- Dokumint ferzjenûmer: 149
-- Dokumint oanmeitsjen tiid: 2026-12-04 (GMT)
+- Dokumint ferzjenûmer: 150
+- Dokumint oanmeitsjen tiid: 2026-12-11 (GMT)
 
 ## 2 Plan Details
 

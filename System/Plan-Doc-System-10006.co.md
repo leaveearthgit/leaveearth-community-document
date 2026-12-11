@@ -6,8 +6,8 @@ Stu documentu serà sincronizatu cù github: https://github.com/leaveearthgit/le
 
 ## 1 Document Information
 
-- Numeru di versione di u documentu: 149
-- U tempu di creazione di documenti: 2026-12-04 (GMT)
+- Numeru di versione di u documentu: 150
+- U tempu di creazione di documenti: 2026-12-11 (GMT)
 
 ## 2 Dettagli di u pianu
 
