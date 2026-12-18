@@ -6,8 +6,8 @@ Dette dokumentet vil bli synkronisert til github: https://github.com/leaveearthg
 
 ## 1 Dokumentinformasjon
 
-- Dokumentets versjonsnummer: 150
-- Dokumentopprettingstid: 2026-12-11 (GMT)
+- Dokumentets versjonsnummer: 151
+- Dokumentopprettingstid: 2026-12-18 (GMT)
 
 ## 2 Plandetaljer
 

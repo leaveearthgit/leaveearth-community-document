@@ -6,8 +6,8 @@ Mokanda oyo ekozala synchronisé na github: https://github.com/leaveearthgit/lea
 
 ## 1 Basango ya mikanda
 
-- Nimero ya version ya mokanda: 150
-- Tango ya bokeli mikanda: 2026-12-11 (GMT)
+- Nimero ya version ya mokanda: 151
+- Tango ya bokeli mikanda: 2026-12-18 (GMT)
 
 ## 2 Makambo ya mikemike ya mwango
 

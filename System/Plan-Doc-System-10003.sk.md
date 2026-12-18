@@ -6,8 +6,8 @@ Tento dokument bude synchronizovaný s githubom: https://github.com/leaveearthgi
 
 ## 1 Informácie o dokumente
 
-- Číslo verzie dokumentu: 150
-- Čas vytvorenia dokumentu: 2026-12-11 (GMT)
+- Číslo verzie dokumentu: 151
+- Čas vytvorenia dokumentu: 2026-12-18 (GMT)
 
 ## 2 Podrobnosti plánu
 

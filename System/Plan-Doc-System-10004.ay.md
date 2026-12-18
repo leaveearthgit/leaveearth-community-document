@@ -6,8 +6,8 @@ Aka qillqatax github ukar sincronizado ukhamawa: https://github.com/leaveearthgi
 
 ## 1 Documento Yatiyawi
 
-- Documento versión ukaxa jakhuwa: 150
-- Documento luraña pacha: 2026-12-11 (GMT)
+- Documento versión ukaxa jakhuwa: 151
+- Documento luraña pacha: 2026-12-18 (GMT)
 
 ## 2 Plan Detalles ukanakat yatxataña
 

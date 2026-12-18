@@ -6,8 +6,8 @@ Bu belge github ile senkronize edilecek: https://github.com/leaveearthgit/leavee
 
 ## 1 belge bilgisi
 
-- Belge sürüm numarası: 150
-- Belge oluşturma süresi: 2026-12-11 (GMT)
+- Belge sürüm numarası: 151
+- Belge oluşturma süresi: 2026-12-18 (GMT)
 
 ## 2 Ayrıntıları Planla
 

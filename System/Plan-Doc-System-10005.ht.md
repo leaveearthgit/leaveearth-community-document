@@ -6,8 +6,8 @@ Dokiman sa a pral senkronize ak github: https://github.com/leaveearthgit/leaveea
 
 ## 1 Enfòmasyon sou Dokiman
 
-- Nimewo vèsyon dokiman an: 150
-- Tan kreyasyon dokiman an: 2026-12-11 (GMT)
+- Nimewo vèsyon dokiman an: 151
+- Tan kreyasyon dokiman an: 2026-12-18 (GMT)
 
 ## 2 Detay Plan
 

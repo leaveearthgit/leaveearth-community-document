@@ -6,8 +6,8 @@ He document hi github nen a inmil ang: https://github.com/leaveearthgit/leaveear
 
 ## 1 Document Thu hriat tur
 
-- Document version number a ni: 150
-- Document siam hun chhung: 2026-12-11 (GMT)
+- Document version number a ni: 151
+- Document siam hun chhung: 2026-12-18 (GMT)
 
 ## 2 Plan Chipchiar zawka hriat theih
 

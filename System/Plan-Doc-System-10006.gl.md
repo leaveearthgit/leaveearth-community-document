@@ -6,8 +6,8 @@ Este documento sincronizarase con github: https://github.com/leaveearthgit/leave
 
 ## 1 Información do documento
 
-- Número de versión do documento: 150
-- Tempo de creación do documento: 2026-12-11 (GMT)
+- Número de versión do documento: 151
+- Tempo de creación do documento: 2026-12-18 (GMT)
 
 ## 2 Detalles do plan
 
