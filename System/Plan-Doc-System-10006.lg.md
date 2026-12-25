@@ -6,8 +6,8 @@ Ekiwandiiko kino kijja kukwatagana ne github: https://github.com/leaveearthgit/l
 
 ## 1 Amawulire mu biwandiiko
 
-- Ennamba y'enkyusa y'ekiwandiiko: 151
-- Obudde bw’okutonda ebiwandiiko: 2026-12-18 (GMT)
+- Ennamba y'enkyusa y'ekiwandiiko: 152
+- Obudde bw’okutonda ebiwandiiko: 2026-12-25 (GMT)
 
 ## 2 Ebikwata ku nteekateeka
 

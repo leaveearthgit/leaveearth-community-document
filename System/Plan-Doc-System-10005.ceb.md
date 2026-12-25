@@ -6,8 +6,8 @@ Kini nga dokumento i-synchronize sa github: https://github.com/leaveearthgit/lea
 
 ## 1 Impormasyon sa Dokumento
 
-- Numero sa bersyon sa dokumento: 151
-- Panahon sa paghimo og dokumento: 2026-12-18 (GMT)
+- Numero sa bersyon sa dokumento: 152
+- Panahon sa paghimo og dokumento: 2026-12-25 (GMT)
 
 ## 2 Mga Detalye sa Plano
 

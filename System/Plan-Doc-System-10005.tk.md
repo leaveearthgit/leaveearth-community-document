@@ -6,8 +6,8 @@ Bu resminama github bilen sinhronlaşdyrylar: https://github.com/leaveearthgit/l
 
 ## 1 Resminama maglumatlary
 
-- Resminamanyň wersiýa belgisi: 151
-- Resminamalary döretmek wagty: 2026-12-18 (GMT)
+- Resminamanyň wersiýa belgisi: 152
+- Resminamalary döretmek wagty: 2026-12-25 (GMT)
 
 ## 2 Jikme-jiklikleri meýilleşdiriň
 

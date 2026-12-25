@@ -6,8 +6,8 @@ Le dokhumenti izovumelaniswa ku-github: https://github.com/leaveearthgit/leaveea
 
 ## 1 Ulwazi Lombhalo
 
-- Inombolo yenguqulo yedokhumenti: 151
-- Isikhathi sokudala idokhumenti: 2026-12-18 (GMT)
+- Inombolo yenguqulo yedokhumenti: 152
+- Isikhathi sokudala idokhumenti: 2026-12-25 (GMT)
 
 ## 2 Hlela Imininingwane
 

@@ -6,8 +6,8 @@ Dieses Dokument wird mit github synchronisiert: https://github.com/leaveearthgit
 
 ## 1 Dokumentinformationen
 
-- Versionsnummer des Dokuments: 151
-- Erstellungszeit des Dokuments: 2026-12-18 (GMT)
+- Versionsnummer des Dokuments: 152
+- Erstellungszeit des Dokuments: 2026-12-25 (GMT)
 
 ## 2 Plandetails
 

@@ -6,8 +6,8 @@ Déanfar an doiciméad seo a shioncronú le github: https://github.com/leaveeart
 
 ## 1 Faisnéis Doiciméad
 
-- Uimhir leagan an doiciméid: 151
-- Am cruthú doiciméad: 2026-12-18 (GMT)
+- Uimhir leagan an doiciméid: 152
+- Am cruthú doiciméad: 2026-12-25 (GMT)
 
 ## 2 Sonraí an Phlean
 

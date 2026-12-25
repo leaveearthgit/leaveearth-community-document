@@ -6,8 +6,8 @@ Este documento se sincronizará con github: https://github.com/leaveearthgit/lea
 
 ## 1 Información del Documento
 
-- Número de versión del documento: 151
-- Hora de creación del documento: 2026-12-18 (GMT)
+- Número de versión del documento: 152
+- Hora de creación del documento: 2026-12-25 (GMT)
 
 ## 2 Detalles del plan
 

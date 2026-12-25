@@ -6,8 +6,8 @@ Olu xwebhu luyakwenziwa ngaxeshanye kwi github: https://github.com/leaveearthgit
 
 ## 1 Ulwazi loxwebhu
 
-- Inombolo yenguqulelo yoxwebhu: 151
-- Ixesha lokudala uxwebhu: 2026-12-18 (GMT)
+- Inombolo yenguqulelo yoxwebhu: 152
+- Ixesha lokudala uxwebhu: 2026-12-25 (GMT)
 
 ## 2 Cwangcisa Iinkcukacha
 

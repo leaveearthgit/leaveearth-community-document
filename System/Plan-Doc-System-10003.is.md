@@ -6,8 +6,8 @@
 
 ## 1 Skjalupplýsingar
 
-- Útgáfunúmer skjalsins: 151
-- Tími til að búa til skjöl: 2026-12-18 (GMT)
+- Útgáfunúmer skjalsins: 152
+- Tími til að búa til skjöl: 2026-12-25 (GMT)
 
 ## 2 Skipulagsupplýsingar
 

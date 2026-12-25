@@ -6,8 +6,8 @@ See dokument sünkroonitakse Githubiga: https://github.com/leaveearthgit/leaveea
 
 ## 1 Dokumendi teave
 
-- Dokumendi versiooni number: 151
-- Dokumendi loomise aeg: 2026-12-18 (GMT)
+- Dokumendi versiooni number: 152
+- Dokumendi loomise aeg: 2026-12-25 (GMT)
 
 ## 2 Plaani üksikasjad
 

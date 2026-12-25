@@ -6,8 +6,8 @@ Aquest document es sincronitzarà amb github: https://github.com/leaveearthgit/l
 
 ## 1 Informació del document
 
-- Número de versió del document: 151
-- Temps de creació del document: 2026-12-18 (GMT)
+- Número de versió del document: 152
+- Temps de creació del document: 2026-12-25 (GMT)
 
 ## 2 Detalls del pla
 

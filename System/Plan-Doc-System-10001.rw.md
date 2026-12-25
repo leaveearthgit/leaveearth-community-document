@@ -6,8 +6,8 @@ Iyi nyandiko izahuzwa na github: https://github.com/leaveearthgit/leaveearth-com
 
 ## 1 Amakuru yinyandiko
 
-- Inomero y'inyandiko: 151
-- Igihe cyo gukora inyandiko: 2026-12-18 (GMT)
+- Inomero y'inyandiko: 152
+- Igihe cyo gukora inyandiko: 2026-12-25 (GMT)
 
 ## 2 Tegura Ibisobanuro
 

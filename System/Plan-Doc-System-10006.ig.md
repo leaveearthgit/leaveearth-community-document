@@ -6,8 +6,8 @@ A ga-emekọrịta akwụkwọ a na github: https://github.com/leaveearthgit/lea
 
 ## 1 Ozi akwụkwọ
 
-- Nọmba ụdị akwụkwọ: 151
-- Oge imepụta akwụkwọ: 2026-12-18 (GMT)
+- Nọmba ụdị akwụkwọ: 152
+- Oge imepụta akwụkwọ: 2026-12-25 (GMT)
 
 ## 2 Nkọwa atụmatụ
 
