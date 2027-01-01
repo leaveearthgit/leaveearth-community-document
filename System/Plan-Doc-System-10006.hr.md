@@ -6,8 +6,8 @@ Ovaj će dokument biti sinkroniziran na github: https://github.com/leaveearthgit
 
 ## 1 Informacije o dokumentu
 
-- Broj verzije dokumenta: 152
-- Vrijeme izrade dokumenta: 2026-12-25 (GMT)
+- Broj verzije dokumenta: 153
+- Vrijeme izrade dokumenta: 2027-01-01 (GMT)
 
 ## 2 Detalji plana
 

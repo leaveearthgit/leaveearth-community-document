@@ -6,8 +6,8 @@ Tämä asiakirja synkronoidaan githubin kanssa: https://github.com/leaveearthgit
 
 ## 1 Asiakirjan tiedot
 
-- Asiakirjan versionumero: 152
-- Asiakirjan luomisaika: 2026-12-25 (GMT)
+- Asiakirjan versionumero: 153
+- Asiakirjan luomisaika: 2027-01-01 (GMT)
 
 ## 2 Suunnitelman tiedot
 

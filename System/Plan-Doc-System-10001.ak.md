@@ -6,8 +6,8 @@ Wɔbɛma saa krataa yi ayɛ synchronized ne github: https://github.com/leaveeart
 
 ## 1 Nwoma ho Nsɛm
 
-- Document version nɔma: 152
-- Nwoma a wɔbɔ no bere: 2026-12-25 (GMT)
+- Document version nɔma: 153
+- Nwoma a wɔbɔ no bere: 2027-01-01 (GMT)
 
 ## 2 Nhyehyɛe no Ho Nsɛm
 

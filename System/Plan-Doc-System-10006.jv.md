@@ -6,8 +6,8 @@ Dokumen iki bakal disinkronake menyang github: https://github.com/leaveearthgit/
 
 ## 1 Informasi Dokumen
 
-- Nomer versi dokumen: 152
-- Wektu nggawe dokumen: 2026-12-25 (GMT)
+- Nomer versi dokumen: 153
+- Wektu nggawe dokumen: 2027-01-01 (GMT)
 
 ## 2 Rincian Rencana
 

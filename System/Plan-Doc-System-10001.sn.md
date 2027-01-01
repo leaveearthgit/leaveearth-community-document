@@ -6,8 +6,8 @@ Iri gwaro rinozowiriraniswa kune github: https://github.com/leaveearthgit/leavee
 
 ## 1 Document Information
 
-- Document version nhamba: 152
-- Nguva yekugadzira gwaro: 2026-12-25 (GMT)
+- Document version nhamba: 153
+- Nguva yekugadzira gwaro: 2027-01-01 (GMT)
 
 ## 2 Ronga Details
 

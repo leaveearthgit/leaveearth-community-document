@@ -6,8 +6,8 @@ Dokumentu hau github-ekin sinkronizatuko da: https://github.com/leaveearthgit/le
 
 ## 1 Dokumentuari buruzko informazioa
 
-- Dokumentuaren bertsio-zenbakia: 152
-- Dokumentuak sortzeko denbora: 2026-12-25 (GMT)
+- Dokumentuaren bertsio-zenbakia: 153
+- Dokumentuak sortzeko denbora: 2027-01-01 (GMT)
 
 ## 2 Planaren xehetasunak
 

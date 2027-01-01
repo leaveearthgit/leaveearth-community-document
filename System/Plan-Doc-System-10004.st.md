@@ -6,8 +6,8 @@ Tokomane ena e tla hokahanngoa le github: https://github.com/leaveearthgit/leave
 
 ## 1 Boitsebiso ba Tokomane
 
-- Nomoro ea mofuta oa tokomane: 152
-- Nako ea ho etsa litokomane: 2026-12-25 (GMT)
+- Nomoro ea mofuta oa tokomane: 153
+- Nako ea ho etsa litokomane: 2027-01-01 (GMT)
 
 ## 2 Lintlha tsa moralo
 

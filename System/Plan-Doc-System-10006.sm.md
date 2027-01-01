@@ -6,8 +6,8 @@ O lenei pepa o le a tuʻufaʻatasia i le github: https://github.com/leaveearthgi
 
 ## 1 Fa'amatalaga Fa'amaumauga
 
-- Numera fa'amaumauga o pepa: 152
-- Taimi e fai ai pepa: 2026-12-25 (GMT)
+- Numera fa'amaumauga o pepa: 153
+- Taimi e fai ai pepa: 2027-01-01 (GMT)
 
 ## 2 Fa'amatalaga Fuafuaga
 

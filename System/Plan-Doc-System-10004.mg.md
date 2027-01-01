@@ -6,8 +6,8 @@ Ity antontan-taratasy ity dia hatambatra amin'ny github: https://github.com/leav
 
 ## 1 Document Information
 
-- Laharana dikan-drakitra: 152
-- Fotoana famoronana antontan-taratasy: 2026-12-25 (GMT)
+- Laharana dikan-drakitra: 153
+- Fotoana famoronana antontan-taratasy: 2027-01-01 (GMT)
 
 ## 2 Tsipirian'ny drafitra
 

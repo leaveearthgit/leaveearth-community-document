@@ -6,8 +6,8 @@ Dis dɔkyumɛnt go sinkroniz to github: https://github.com/leaveearthgit/leaveea
 
 ## 1 Dokumɛnt Infɔmeshɔn
 
-- Dokumɛnt vɛshɔn nɔmba: 152
-- Dokumɛnt krieshɔn tɛm: 2026-12-25 (GMT)
+- Dokumɛnt vɛshɔn nɔmba: 153
+- Dokumɛnt krieshɔn tɛm: 2027-01-01 (GMT)
 
 ## 2 Di Ditiɛl dɛn fɔ Plan
 

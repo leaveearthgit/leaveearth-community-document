@@ -6,8 +6,8 @@
 
 ## 1 Dokumentaj Informoj
 
-- Dokumenta versio numero: 152
-- Tempo de kreado de dokumentoj: 2026-12-25 (GMT)
+- Dokumenta versio numero: 153
+- Tempo de kreado de dokumentoj: 2027-01-01 (GMT)
 
 ## 2 Planaj Detaloj
 

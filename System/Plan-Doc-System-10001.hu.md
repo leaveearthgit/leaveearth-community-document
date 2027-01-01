@@ -6,8 +6,8 @@ Ez a dokumentum szinkronizálva lesz a githubbal: https://github.com/leaveearthg
 
 ## 1 Dokumentum információk
 
-- A dokumentum verziószáma: 152
-- Dokumentumkészítés ideje: 2026-12-25 (GMT)
+- A dokumentum verziószáma: 153
+- Dokumentumkészítés ideje: 2027-01-01 (GMT)
 
 ## 2 Terv részletei
 

@@ -6,8 +6,8 @@ E hoʻonohonoho ʻia kēia palapala i github: https://github.com/leaveearthgit/l
 
 ## 1 ʻIke Palapala
 
-- Helu mana palapala: 152
-- Ka manawa hana palapala: 2026-12-25 (GMT)
+- Helu mana palapala: 153
+- Ka manawa hana palapala: 2027-01-01 (GMT)
 
 ## 2 Nā kikoʻī hoʻolālā
 

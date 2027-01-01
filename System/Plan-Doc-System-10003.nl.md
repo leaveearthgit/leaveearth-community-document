@@ -6,8 +6,8 @@ Dit document wordt gesynchroniseerd met github: https://github.com/leaveearthgit
 
 ## 1 Documenteer informatie
 
-- Documentversienummer: 152
-- Aanmaaktijd document: 2026-12-25 (GMT)
+- Documentversienummer: 153
+- Aanmaaktijd document: 2027-01-01 (GMT)
 
 ## 2 Plandetails
 

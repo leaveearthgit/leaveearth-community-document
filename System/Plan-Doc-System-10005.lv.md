@@ -6,8 +6,8 @@
 
 ## 1 Dokumenta informācija
 
-- Dokumenta versijas numurs: 152
-- Dokumenta izveides laiks: 2026-12-25 (GMT)
+- Dokumenta versijas numurs: 153
+- Dokumenta izveides laiks: 2027-01-01 (GMT)
 
 ## 2 Plāna detaļas
 

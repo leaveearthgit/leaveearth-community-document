@@ -6,8 +6,8 @@ Detta dokument kommer att synkroniseras till github: https://github.com/leaveear
 
 ## 1 Dokumentinformation
 
-- Dokumentets versionsnummer: 152
-- Tid för att skapa dokument: 2026-12-25 (GMT)
+- Dokumentets versionsnummer: 153
+- Tid för att skapa dokument: 2027-01-01 (GMT)
 
 ## 2 Plandetaljer
 

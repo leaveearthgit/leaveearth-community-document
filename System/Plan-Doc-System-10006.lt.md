@@ -6,8 +6,8 @@
 
 ## 1 Dokumento informacija
 
-- Dokumento versijos numeris: 152
-- Dokumento sukūrimo laikas: 2026-12-25 (GMT)
+- Dokumento versijos numeris: 153
+- Dokumento sukūrimo laikas: 2027-01-01 (GMT)
 
 ## 2 Plano detalės
 

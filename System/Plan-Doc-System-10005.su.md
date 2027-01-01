@@ -6,8 +6,8 @@ Dokumén ieu bakal disingkronkeun kana github: https://github.com/leaveearthgit/
 
 ## 1 Émbaran Dokumén
 
-- Nomer versi dokumén: 152
-- Waktu nyieun dokumén: 2026-12-25 (GMT)
+- Nomer versi dokumén: 153
+- Waktu nyieun dokumén: 2027-01-01 (GMT)
 
 ## 2 Rincian rencana
 

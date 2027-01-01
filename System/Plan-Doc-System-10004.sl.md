@@ -6,8 +6,8 @@ Ta dokument bo sinhroniziran z github: https://github.com/leaveearthgit/leaveear
 
 ## 1 Informacije o dokumentu
 
-- Številka različice dokumenta: 152
-- Čas izdelave dokumenta: 2026-12-25 (GMT)
+- Številka različice dokumenta: 153
+- Čas izdelave dokumenta: 2027-01-01 (GMT)
 
 ## 2 Podrobnosti načrta
 

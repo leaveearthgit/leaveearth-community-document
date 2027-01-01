@@ -6,8 +6,8 @@ Tokomane ye e tla nyalantšhwa le github: https://github.com/leaveearthgit/leave
 
 ## 1 Tshedimošo ya Tokomane
 
-- Nomoro ya phetolelo ya tokomane: 152
-- Nako ya tlholo ya ditokomane: 2026-12-25 (GMT)
+- Nomoro ya phetolelo ya tokomane: 153
+- Nako ya tlholo ya ditokomane: 2027-01-01 (GMT)
 
 ## 2 Dintlha tša Thulaganyo
 

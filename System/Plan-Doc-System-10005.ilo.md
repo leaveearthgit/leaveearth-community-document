@@ -6,8 +6,8 @@ Daytoy a dokumento ket maisinkronisar iti github: https://github.com/leaveearthg
 
 ## 1 Impormasion ti Dokumento
 
-- Numero ti bersion ti dokumento: 152
-- Oras ti panagpartuat ti dokumento: 2026-12-25 (GMT)
+- Numero ti bersion ti dokumento: 153
+- Oras ti panagpartuat ti dokumento: 2027-01-01 (GMT)
 
 ## 2 Detalye ti Plano
 
